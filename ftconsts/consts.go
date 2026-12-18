@@ -124,4 +124,8 @@ const (
 
 	// JuniperMacsecStateFunctionalTranslator is the name of the Juniper MACsec state functional translator.
 	JuniperMacsecStateFunctionalTranslator = "juniper-macsec-state-ft"
+
+	// JuniperVendorDropsTranslator is the name of a translator that provides Juniper integrated-circuit
+	// vendor drop counters in the layout defined by the OpenConfig vendor counter guide.
+	JuniperVendorDropsTranslator = "juniper-vendordrops-ft"
 )

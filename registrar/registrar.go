@@ -43,6 +43,7 @@ import (
 	"github.com/openconfig/functional-translators/ciscoxr/ciscoxrvendordrops"
 	"github.com/openconfig/functional-translators/ftconsts"
 	"github.com/openconfig/functional-translators/juniper/junipermacsecstate"
+	"github.com/openconfig/functional-translators/juniper/junipervendordrops"
 	"github.com/openconfig/functional-translators/translator"
 )
 
@@ -80,6 +81,7 @@ var (
 		ftconsts.CiscoXRTransceiverTranslator:                             ciscoxrtransceiver.New(),
 		ftconsts.CiscoXRVendorDropsTranslator:                             ciscoxrvendordrops.New(),
 		ftconsts.JuniperMacsecStateFunctionalTranslator:                   junipermacsecstate.New(),
+		ftconsts.JuniperVendorDropsTranslator:                             junipervendordrops.New(),
 		// go/keep-sorted end
 	}
 )
